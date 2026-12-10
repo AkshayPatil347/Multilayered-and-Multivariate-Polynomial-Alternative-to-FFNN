@@ -1,0 +1,1 @@
+# Multilayered-and-Multivariate-Polynomial-Alternative-to-FFNN
